@@ -101,6 +101,8 @@ export class BarcodeCustomUiAlternatePage {
                 }),
               ],
               extractedDocumentFormats: await this.scanbotUtils.getAcceptedBarcodeDocumentFormats(),
+              optimizedForOverlays: true,
+              lowLatencyTracking: true,
             }),
             overlayConfiguration: {
               overlayEnabled: true,

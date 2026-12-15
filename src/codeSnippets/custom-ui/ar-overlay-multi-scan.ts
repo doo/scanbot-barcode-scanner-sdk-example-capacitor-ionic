@@ -30,6 +30,7 @@ function createAndAttachBarcodeScanner(element: HTMLElement) {
     // Barcode Scanner configurations
     scannerConfiguration: new BarcodeScannerConfiguration({
       optimizedForOverlays: true,
+      lowLatencyTracking: true,
     }),
   };
 

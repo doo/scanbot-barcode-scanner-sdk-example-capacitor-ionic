@@ -16,6 +16,7 @@ async function applyAROverlay(barcodeCustomUIComponent: BarcodeCustomUIComponent
   await barcodeCustomUIComponent.configuration.setScannerConfiguration(
     new BarcodeScannerConfiguration({
       optimizedForOverlays: true,
+      lowLatencyTracking: true,
     }),
   );
 }
