@@ -33,7 +33,7 @@
     "@capacitor/ios": "^9.0.0",
     "@capacitor/preferences": "^9.0.0",
     "@capacitor/status-bar": "^9.0.0",
-    "@capawesome/capacitor-file-picker": "8.1.1",
+    "@capawesome/capacitor-file-picker": "9.0.0",
     "@ionic/angular": "^8.0.0",
     "capacitor-plugin-scanbot-barcode-scanner-sdk": "11.0.0-rc.1",
     "ionicons": "^8.0.13",
